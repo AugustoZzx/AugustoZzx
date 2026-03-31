@@ -1,63 +1,72 @@
-<h1 align="center">Hi, I'm Augusto 👋</h1>
-<h3 align="center">Brazilian Developer • Discord Bot Developer • Game Porting Enthusiast</h3>
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/AugustoZzx">
-    <img src="https://img.shields.io/badge/GitHub-AugustoZzx-181717?style=for-the-badge&logo=github" />
-  </a>
-  <img src="https://img.shields.io/badge/Age-17-0A66C2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Country-Brazil-009C3B?style=for-the-badge" />
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&text=Augusto%20Zzx&fontSize=42&fontAlignY=38&desc=Android%20Game%20Ports%20%E2%80%A2%20Custom%20Runtimes%20%E2%80%A2%20Discord%20Bots&descAlignY=58" />
 
-## 💫 About Me
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&center=true&vCenter=true&width=900&lines=Brazilian+Developer;Focused+on+Android+ports+and+game+adaptation;Building+custom+runtimes%2C+tools+and+Discord+bots)](https://git.io/typing-svg)
 
-- 🇧🇷 Brazilian developer
-- 🤖 I build **Discord bots**
-- 🎮 I port **computer games to mobile platforms**
-- 💻 I work with:
-  - **JavaScript**
-  - **C#**
-  - **C++**
-  - **Python**
-- 🚀 Always learning and improving my development skills
-
-## 🌐 Discord
-
-<p align="left">
+<p>
   <a href="https://discord.gg/bUKkCHV5H">
     <img src="https://img.shields.io/badge/Discord-Join%20My%20Server-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
   </a>
+  <img src="https://img.shields.io/badge/Country-Brazil-009C3B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Age-17-0A66C2?style=for-the-badge" />
 </p>
 
-## 💻 Tech Stack
+</div>
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=js,cs,cpp,py,nodejs,git,github,vscode,visualstudio" />
-</p>
+## 👨‍💻 About Me
+
+I'm Augusto, a Brazilian developer focused on **porting computer games to Android**, building **custom runtimes**, and creating **Discord bots**.
+
+- 🎮 Porting PC games to mobile platforms
+- ⚙️ Working on runtime adaptation and platform-specific solutions
+- 🤖 Developing Discord bots and automation tools
+- 🧠 Constantly improving performance, compatibility and usability on mobile
+- 💬 Open to connecting with developers who enjoy reverse engineering, game tech and tooling
+
+## 🚀 Main Focus
+
+- **Android game ports**
+- **Custom runtime work**
+- **Touch control adaptation**
+- **Mobile performance and compatibility**
+- **Discord bot development**
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+[![My Skills](https://skillicons.dev/icons?i=cs,cpp,js,py,nodejs,git,github,vscode,visualstudio,dotnet,androidstudio)](https://skillicons.dev)
+
+</div>
+
+## 🌟 Featured Project
+
+### [Celeste Android](https://github.com/AugustoZzx/CELESTE-PORT-)
+Android adaptation of **Celeste** built with **C#**, **.NET 9**, **MonoGame** and **FMOD**, focused on touch controls, compatibility, performance and stability for mobile devices.
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AugustoZzx&theme=tokyonight&hide_border=true&show_icons=true" height="160" />
-  <img src="https://nirzak-streak-stats.vercel.app/?user=AugustoZzx&theme=tokyonight&hide_border=true" height="160" />
-</p>
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AugustoZzx&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AugustoZzx&layout=compact&theme=tokyonight&hide_border=true" />
+</div>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AugustoZzx&theme=tokyonight&hide_border=true&layout=compact" height="160" />
-</p>
+## 🎯 What Defines My Work
 
-## 🏆 GitHub Trophies
+- Turning desktop game logic into mobile-friendly experiences
+- Adapting gameplay systems for touch input
+- Building practical tooling around ports and runtime structure
+- Mixing low-level problem solving with real gameplay usability
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=AugustoZzx&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&margin-h=10" />
-</p>
+## 📫 Contact
 
-## ✍️ Developer Quote
+<div align="left">
+  <a href="https://discord.gg/bUKkCHV5H">
+    <img src="https://img.shields.io/badge/Discord-Join%20the%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
+  </a>
+</div>
 
-<p align="center">
-  <i>"Code is not just syntax — it's creativity, logic, and persistence."</i>
-</p>
-
-<p align="center">
-  <img src="https://visitcount.itsvg.in/api?id=AugustoZzx&icon=5&color=12" />
-</p>
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=gradient" />
+</div>
